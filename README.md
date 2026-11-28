@@ -10,6 +10,13 @@ brew tap drumandbytes/tap
 
 ## Available Casks
 
+### aeroswipe
+Swipe between AeroSpace workspaces with three fingers on the trackpad, per monitor. Needs Input Monitoring permission. Requires Apple Silicon and macOS Ventura or later.
+
+```bash
+brew install --cask drumandbytes/tap/aeroswipe
+```
+
 ### airplay-screen
 Starts and stops AirPlay screen mirroring from the command line, with the menu bar hidden: `airplay-screen list | start <name> | stop | status`. Needs Accessibility permission for the app you run it from. Requires Apple Silicon and macOS Ventura or later.
 
