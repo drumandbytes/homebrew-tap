@@ -1,6 +1,6 @@
 cask "aeroswipe" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0"
+  sha256 "cec3c8c32ee4ac2722056abb201f1ecb527e51f3d1595f047d59d32fe7ee03dd"
 
   url "https://github.com/drumandbytes/aeroswipe-swift/releases/download/v#{version}/AeroSwipe-#{version}.zip"
   name "AeroSwipe"
