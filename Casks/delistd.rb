@@ -3,29 +3,28 @@ cask "delistd" do
   postflight_steps do
     on_macos do
       run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "delistd"], chdir: "."
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "eraser"], chdir: "."
     end
   end
 
-  version "2.7.9"
+  version "3.0.0"
 
   on_macos do
     on_arm do
-      sha256 "fa0406d0d560f7a8c5d6ca72621fda478bd96f8c113d7ebf052b3710b5257f59"
+      sha256 "feeeab3122cdfd10673261088fe2b1b24425dde825135ac2d8b98708d104b327"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e2e286f6a4cc41862fa93b91c22a609d996b7632294c3b7ba1b1b51dbce2ddc8"
+      sha256 "e764eb30225cd29b3a1d632120038ffcaaaca6bb236fe88421a7fc74434bceb0"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "95aa2f4114b42252089f6b2716976da145aea641b59809c74c5a8c51ccc16440"
+      sha256 "74fc7cd7e328116c010087d66034e4040d74d97c282aa60efc133ca92552a217"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "935d7f051b98db32ecd418d2ecaab72d831fa130a950dcc78569a20c1fd452f3"
+      sha256 "42e13044d47176bc7d55c456ec69916868a5969974a9985bbb2f5de94a2fd9c0"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,15 +38,11 @@ cask "delistd" do
   end
 
   binary "delistd"
-  binary "eraser"
 
   zap :not_required
 
   caveats <<~EOS
-    Eraser is now Delistd. The `eraser` command still works for now, but will be removed
-    in a future major release; use `delistd`.
-
-    Config lives at ~/.eraser/config.yaml (unchanged). Start with:
+    Config lives at ~/.delistd/config.yaml (unchanged). Start with:
       delistd serve      # web UI at http://localhost:8080
     `delistd fill` / `delistd confirm` also need Chrome installed.
   EOS
