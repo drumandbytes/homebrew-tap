@@ -1,6 +1,6 @@
 cask "music-router" do
-  version "1.2.0"
-  sha256 "da6bfb02b422d3f4f58bad8bdcfd1406b398cabfae44968bd918de444954ab16"
+  version "1.2.1"
+  sha256 "2aa4b1f04368fe04216fbb2445590a90fe67756b71a6ca5973b62dd5459d8e06"
 
   url "https://github.com/drumandbytes/music-router/releases/download/v#{version}/MusicRouter-#{version}.zip"
   name "Music Router"
