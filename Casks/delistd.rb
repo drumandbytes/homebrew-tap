@@ -6,25 +6,25 @@ cask "delistd" do
     end
   end
 
-  version "3.0.6"
+  version "3.1.0"
 
   on_macos do
     on_arm do
-      sha256 "28f32bb52379d7448f92241f6bdda4f077cccddec4bf8f92b2f86d3eca3e185b"
+      sha256 "9f0e3484c6e1ac29ca6a73fa62a9e8992861dc336efd066c126b2319271efe2c"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8bc426580468776561fcc3ae059d3125cdb27f5cd1e7816afa1e7ac8d471c6f7"
+      sha256 "c545db3c5fb5b87a4af70a7bf382d4433e6e039f318168952fa3b8b32b99844b"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "af8a71f6f5cbb8b9019c520602e5fcc4a44253c5553be730a860c82c540950ab"
+      sha256 "b1b47969ed9d97a4ee37b72fb1f1e3f43af88ea84bf26dd8244584b56fbcf431"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "70ab0ac295bb7c7011a91caddd4a9b7b714842e74c404f04c1c5911105804897"
+      sha256 "37375cb23a0aade153260845e9086ee99fde74f7fc8c79a0a1bc7c994859be27"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_linux_amd64.tar.gz"
     end
   end
