@@ -6,25 +6,25 @@ cask "delistd" do
     end
   end
 
-  version "3.7.0"
+  version "3.8.0"
 
   on_macos do
     on_arm do
-      sha256 "cdd1bc23779d1a68c2a18c181c88f7170be13c088c541e82cf9a54a38f3db677"
+      sha256 "3fa42e371cd3c498675122a6edaf4e44ab6696ebcf659f8babb62bf16fc059db"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "69ea2940decd8fccd79c648dc470726c0ca8c7bc3c54a142008370d7a13aab35"
+      sha256 "83425263a576db3f86c664c981c5021f99eeed41fd6f4f6731eb85147d37cea3"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6c48c5a04a93583a75824d21e2cc97691da154de0c37a073775603798728a356"
+      sha256 "14dab414fdea4a5a2d000a2aea61e0a9cc8c057f9d286970e46f3be507f45071"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "094b723482d6e6bfe4ca97f2c54e67b0478a6ee5caf68d1422838af9cc42fe5a"
+      sha256 "e4e63418d0890ba38d3372706ad11949aec63824049b5818246b0a46178f6ef8"
       url "https://github.com/drumandbytes/delistd/releases/download/v#{version}/delistd_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -41,7 +41,7 @@ cask "delistd" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Config lives at ~/.delistd/config.yaml (unchanged). Start with:
       delistd serve      # web UI at http://localhost:8080
     `delistd fill` / `delistd confirm` also need Chrome installed.
